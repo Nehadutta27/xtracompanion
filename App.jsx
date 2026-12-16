@@ -1,5 +1,10 @@
 import { useState } from "react";
 import "./styles.css";
+import step1 from "./step-1.jpg";
+import step2 from "./step-2.jpg";
+import step3 from "./step-3.jpg";
+import connectImg from "./connect.jpg";
+import togetherImg from "./together.jpg";
 
 const NAV = [
   { href: "#connect", label: "Call/Chat Now" },
@@ -136,9 +141,9 @@ function WhatIs() {
 }
 
 const STEPS3 = [
-  { img: "/step-1.jpg", alt: "A young man smiling as he browses companions on his phone at home", t: "Find a companion who gets you", d: "Browse by language and interest." },
-  { img: "/step-2.jpg", alt: "A young man smiling and talking on a phone call on his sofa", t: "Say everything you’ve been holding in", d: "No judgement. Go at your pace." },
-  { img: "/step-3.jpg", alt: "A young man smiling and walking through a sunny park", t: "Feel lighter", d: "Come back whenever you need to." },
+  { img: step1, alt: "A young man smiling as he browses companions on his phone at home", t: "Find a companion who gets you", d: "Browse by language and interest." },
+  { img: step2, alt: "A young man smiling and talking on a phone call on his sofa", t: "Say everything you’ve been holding in", d: "No judgement. Go at your pace." },
+  { img: step3, alt: "A young man smiling and walking through a sunny park", t: "Feel lighter", d: "Come back whenever you need to." },
 ];
 
 function Steps() {
@@ -184,7 +189,7 @@ function Connect() {
           <p className="sub">No pressure to do more than you’re ready for. Text, voice, video or in person.</p>
         </div>
         <div className="connect">
-          <img src="/connect.jpg" alt="A young man smiling during a video call with an older woman, with call controls on screen" loading="lazy" />
+          <img src={connectImg} alt="A young man smiling during a video call with an older woman, with call controls on screen" loading="lazy" />
           <div className="ways">
             {WAYS.map((w) => (
               <div className="way" key={w.t}>
@@ -352,7 +357,7 @@ function Cta() {
   return (
     <section id="start" className="together">
       <div className="wrap">
-        <img src="/together.jpg" alt="Two XtraCompanion team members smiling, with the words Real Conversations, Real Humans and Real Warmth" loading="lazy" />
+        <img src={togetherImg} alt="Two XtraCompanion team members smiling, with the words Real Conversations, Real Humans and Real Warmth" loading="lazy" />
         <div>
           <h2>You don’t have to face it alone.</h2>
           <p className="lead">Stressed, lonely, celebrating, or just need someone to listen. We’re here for you.</p>
